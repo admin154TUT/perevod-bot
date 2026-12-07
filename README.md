@@ -32,6 +32,10 @@ Russian, English, German, French, Spanish, Turkish, Chinese, Arabic.
 - [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals
 - [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — music from video
 
+## About the developer
+
+Made and documented in public: [post about building the bot](https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno).
+
 ## Keywords
 
 translator bot, переводчик телеграм, перевести текст, перевести фото, translation
