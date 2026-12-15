@@ -276,7 +276,7 @@
 - Manual pair: Русский → English and others
 - 8 languages: ru, en, de, fr, es, tr, zh, ar
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
