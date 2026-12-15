@@ -4,7 +4,7 @@
 
 **Perevod** (@perevod_robot_bot) is a Telegram translator: send text, a photo or a screenshot and get a translation in chat. The language is detected automatically (Russian → English and back). You can also set the language pair manually. 8 languages, free, no registration.
 
-**Bot:** [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh)
+**Bot:** [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-perevodchik.html
 
 
 ## По-русски: переводчик текста, фото и песен
