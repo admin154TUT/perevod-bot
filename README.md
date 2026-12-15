@@ -31,6 +31,7 @@ Russian, English, German, French, Spanish, Turkish, Chinese, Arabic.
 - [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) — cut a song
 - [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals
 - [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — music from video
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — TikTok video without watermark, 20/day
 
 ## About the developer
 
