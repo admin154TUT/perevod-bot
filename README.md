@@ -1,4 +1,4 @@
-# Perevod — переводчик текста, фото и песен в Telegram
+# Переводчик онлайн: перевести текст, перевод, фото — бесплатно — @perevod_robot_bot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@perevod_robot_bot-2CA5E0?logo=telegram)](https://t.me/perevod_robot_bot?start=s_gh_readme)
 
