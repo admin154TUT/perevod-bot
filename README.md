@@ -8,30 +8,48 @@
 >
 > Independent project. Not affiliated with Suno AI.
 
-## По-русски: переводчик текста, фото и песен
+## По-русски: умный переводчик в Telegram
 
-**@perevod_robot_bot** переводит текст, фото/скриншоты и текст песни на 8 языков: русский, английский, немецкий, французский, испанский, турецкий, китайский, арабский. Бесплатно, без регистрации; лимит не подтверждён. Голосовые, аудио, PDF и ссылки на сайты не переводит.
+**@perevod_robot_bot** — переводчик онлайн в Telegram: текст, слово, фразу, предложение, сообщение, переписку, фото или скриншот, меню и вывеску, голосовое и текст песни. Переводит с любого языка на любой: русский, английский, вьетнамский, китайский, корейский, японский, испанский, немецкий, французский, турецкий, арабский и другие.
 
-**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
+Понимает смысл, контекст, тон и сленг. Сам определяет язык, запоминает выбранный язык перевода, а под переводом показывает кнопки другого языка. Работает с фото и голосом, переводит песни. Бесплатно, без регистрации.
+
+**Страница:** https://sunomp3.net/bot-perevodchik.html
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
 
 ## Features
 
-- Translate text, photos and screenshots
-- Automatic language detection
-- Manual pair: Русский → English and others
-- 8 languages: ru, en, de, fr, es, tr, zh, ar
-
+- Translate text, words, phrases, messages, chats, photos, menus, signs, voice messages and song lyrics
+- Understands context, tone, slang and conversational speech
+- Auto language detection and remembers your chosen translation language
+- Quick language buttons below each translation
+- Russian, English, Vietnamese, Chinese, Korean, Japanese, Spanish, German, French, Turkish, Arabic and other languages
+- Powered by Claude Haiku 5.5
+- Free, no registration
 
 ## FAQ
 
 **Is it free?**
-Yes, free with no registration.
+Yes, free and without registration.
 
 **Can it translate text from a photo?**
-Yes, send a photo with text — the bot returns a translation.
+Yes. Send a photo with text — the bot returns a translation. It also reads menus and signs.
 
 **Which languages are supported?**
-Russian, English, German, French, Spanish, Turkish, Chinese, Arabic.
+Any language: Russian, English, Vietnamese, Chinese, Korean, Japanese, Spanish, German, French, Turkish, Arabic and others.
+
+**Can it translate a voice message?**
+Yes. It transcribes the voice message and translates the text.
+
+**Can it translate song lyrics?**
+Yes. Send the song title or lyrics, and the bot will translate the song text.
+
+**Do I need to choose the source language?**
+No. The bot detects it automatically.
+
+## Keywords
+
+переводчик онлайн, перевести текст, переводчик в Telegram, перевести фото, перевод меню, перевод по фото, голосовой перевод, перевести песню, переводчик с любого языка, перевод с русского на английский, перевод с английского на русский, перевод на вьетнамский, ИИ-переводчик, контекстный перевод, translator bot
 
 ## Other bots
 
@@ -40,14 +58,11 @@ Russian, English, German, French, Spanish, Turkish, Chinese, Arabic.
 - [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh_readme) — cut a song
 - [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh_readme) — remove vocals
 - [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_readme) — music from video
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) — TikTok video without watermark, 20/day
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) — TikTok video without watermark
+- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_readme) — video from Threads
 
 ## About the developer
 
 Made and documented in public: [post about building the bot](https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno).
-
-## Keywords
-
-translator bot, переводчик телеграм, перевести текст, перевести фото, translation
 
 Independent tool. Not affiliated with Suno AI.
